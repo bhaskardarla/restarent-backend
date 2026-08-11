@@ -1,0 +1,21 @@
+{
+  "name": "restarent-backend",
+  "version": "1.0.0",
+  "description": "Restaurant backend API built with Node.js.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "restaurant",
+    "backend",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  }
+}
